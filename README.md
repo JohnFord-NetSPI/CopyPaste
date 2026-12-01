@@ -1,3 +1,4 @@
+```
 whoami
 net user
 net localgroup
@@ -14,3 +15,4 @@ Get-Process
 Get-LocalUser
 Get-LocalGroup
 Get-LocalGroupMember Administrators
+```

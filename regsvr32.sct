@@ -1,0 +1,14 @@
+<?XML version="1.0"?>
+<scriptlet>
+<registration
+    description="NetSPI"
+    progid="NetSPI"
+    version="1.00"
+    classid="{20001111-0000-0000-0000-0000FEEDACDC}">
+    <script language="JScript">
+        <![CDATA[
+            new ActiveXObject("WScript.Shell").Run("cmd.exe /c echo Hello from Regsvr32 > C:\\Temp\\regsvr32-local.txt", 0);
+        ]]>
+    </script>
+</registration>
+</scriptlet>

